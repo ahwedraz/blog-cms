@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --ink: #0D0D0D;
+    --paper: #F7F4EF;
+    --bone: #EAE6DF;
+    --rust: #C84B31;
+    --rust-dark: #A03A24;
+    --mist: #8C8880;
+    --line: #D8D4CE;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    background-color: var(--paper);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'DM Serif Display', serif;
+    line-height: 1.2;
+    color: var(--ink);
+  }
+
+  input, select, textarea, button {
+    font-family: 'DM Sans', sans-serif;
+  }
+}
